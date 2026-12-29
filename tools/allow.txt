@@ -2171,3 +2171,6 @@ moeglich
 wuerde
 würde
 Gefuehl, moeglich, wuerde, würde, Gefühl, möglich
+schätze
+wert
+schätze, wert
