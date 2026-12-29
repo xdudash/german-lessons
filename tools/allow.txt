@@ -276,3 +276,13 @@ Wasserkocher
 aufwärmen
 einschalten
 hinzufügen
+Bademantel
+Badesachen
+Handschuhe
+Hosentasche
+Kapuzenpulli
+Regenponcho
+Schirmmütze
+Schlafanzug
+бермуди
+мікину
