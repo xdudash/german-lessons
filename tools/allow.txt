@@ -132,3 +132,6 @@ Jahreszeiten
 fuenfzig
 Regenbogen
 orange
+Handflaeche
+Handfläche
+waschen
