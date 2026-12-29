@@ -2189,3 +2189,10 @@ Nachnehmen, nachnehmen
 versuch
 Überleg
 überleg
+versuch, Überleg, überleg
+Herumirren
+Huette
+Vogelgesang
+Waldspaziergang
+herumirren
+Huette, Vogelgesang, Waldspaziergang, herumirren
