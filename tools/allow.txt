@@ -2300,3 +2300,14 @@ Wohnungsbesichtigung
 wissen
 Гарсоньєра
 гарсоньєра
+Wandfarbe, Farbrolle, Fenstertausch, Fußboden, Fertigstellung, Wasserhahn, Arbeitsleiter, anschließen, Mörtel, Baustaub, kaputtgegangen, Reparatur, Schimmel, tropfender, durchgebrannte, Handwerker
+Arbeitsleiter
+Baustaub
+Farbrolle
+Fenstertausch
+Fußboden
+Look
+verlegen
+протікаючий
+Handwerkertermin, festlegen
+Handwerkertermin
