@@ -1730,3 +1730,12 @@ Stadtpark
 Tiergarten
 Поліцейська
 поліцейська
+Leihrad
+Nachtbus
+Schienenersatzverkehr
+Schwarzfahren
+Tueren
+Verkehrsbetriebs
+Verkehrsstau
+schaffen
+überqueren
