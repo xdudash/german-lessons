@@ -990,3 +990,8 @@ knöpfe
 Augenbrauen
 Haende
 Zaehne
+Augentropfen
+Hustensaft
+Lutschtabletten
+Nasentropfen
+Schnittwunde
