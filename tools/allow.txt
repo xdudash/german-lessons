@@ -588,3 +588,13 @@ ermaessigtes
 hundertfünfzig
 Пересадочний
 пересадочний
+Obstgarten
+Straßenecke
+Trampelpfad
+Uferpromenade
+Unterführung
+Wanderpfad
+Wegmarkierung
+biegen
+gegenueber
+Überführung
