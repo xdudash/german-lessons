@@ -152,3 +152,10 @@ Wohnzimmer
 Zimmerdecke
 stehen
 Wanduhr
+Baecker
+Buchhalter
+Feuerwehrmann
+Schauspieler
+Schueler
+Поліцейський
+поліцейський
