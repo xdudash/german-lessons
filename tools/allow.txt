@@ -631,3 +631,14 @@ volltanken
 парковку
 поворотник
 поломку
+Bike
+Fahrradhelm
+Fahrradverleih
+Frontlicht
+Luftpumpe
+Radfahrer
+Radtour
+Radweg
+Tretroller
+treten
+прайсі
