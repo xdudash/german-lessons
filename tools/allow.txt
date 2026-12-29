@@ -1068,3 +1068,10 @@ Straßenrand
 Roller
 Strassenbahn
 лінка
+Einzelfahrschein
+Fahrkartenautomat
+Fahrkartenkontrolle
+Plaetze
+Rückfahrt
+Studentenrabatt
+guenstig
