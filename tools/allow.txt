@@ -2455,3 +2455,14 @@ Volkslied
 konzert
 quartett
 solo
+Frühnachrichten, Abendnachrichten, Hauptmeldung, Schlagzeile, Wochenblatt, Nachrichtenportal, Sportergebnisse, Pressekonferenz, Redakteur, Fernsehdebatte, Diskussion, verdächtiger
+Abendnachrichten
+Fernsehdebatte
+Frühnachrichten
+Hauptmeldung
+Nachrichtenportal
+Pressekonferenz
+Schlagzeile
+Sportergebnisse
+Wochenblatt
+portal
