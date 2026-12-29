@@ -115,3 +115,9 @@ Muetze
 Regenschirm
 Shirt
 frage
+bezahlen
+finden
+moechte
+setzen
+warten
+öffnen
