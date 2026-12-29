@@ -122,3 +122,5 @@ setzen
 warten
 öffnen
 schließen
+gross
+muede
