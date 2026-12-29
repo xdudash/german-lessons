@@ -110,3 +110,7 @@ weh
 Ehefrau
 Ehemann
 Kindergarten
+Groesse
+Muetze
+Regenschirm
+Shirt
