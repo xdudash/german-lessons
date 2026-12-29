@@ -652,3 +652,15 @@ Wartesaal
 Zugbegleiter
 Zugverbindung
 erreichen
+Bordkarte
+Fensterplatz
+Flugbegleiterin
+Flugticket
+Gepaeckausgabe
+Gepäckausgabe
+Handgepäck
+Kapitaen
+Sicherheitskontrolle
+abheben
+політом
+Ankunftshalle
