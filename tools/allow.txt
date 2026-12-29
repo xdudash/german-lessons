@@ -130,3 +130,5 @@ Ciao
 Geburtstag
 Jahreszeiten
 fuenfzig
+Regenbogen
+orange
