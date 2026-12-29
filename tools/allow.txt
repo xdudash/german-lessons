@@ -1127,3 +1127,8 @@ Sonnenbrille
 Sonnenmilch
 Regenstiefel
 Wetterbericht
+Fruehling
+Jahreszeit
+Sommerferien
+Winterferien
+kühler
