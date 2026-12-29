@@ -1022,3 +1022,8 @@ Mitteilung
 Schulrucksack
 Schultasche
 schlag
+Vereinskamerad
+Vereinskameradin
+Weggefährten
+kennen
+laden
