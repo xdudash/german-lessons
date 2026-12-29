@@ -1536,3 +1536,7 @@ glatzkoepfig
 glatzköpfig
 muskuloes
 tragen
+Mittagspause
+Rückweg
+aufzuwachen
+entspannen
