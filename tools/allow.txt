@@ -313,3 +313,13 @@ Regenschauer
 Schneemann
 Thermometer
 Wettervorhersage
+Bratwurst
+Gefrierfach
+Hähnchenbrust
+Leberwurst
+Räucherwurst
+Tiefkuehlware
+Tiefkühlware
+fett
+packen
+reichen
