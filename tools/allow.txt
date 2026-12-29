@@ -344,3 +344,15 @@ diätetisch
 емменталь
 Joghurtbecher
 Plastiktüte
+Geschmacksrichtung
+Glutenfrei
+Hefekuchen
+Hefezopf
+Lutscher
+Sauerteigbrot
+Vollkornbrot
+glutenfrei
+minzig
+Цільнозерновий
+цільнозерновий
+Schokoladentafel
