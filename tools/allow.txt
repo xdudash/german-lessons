@@ -1997,3 +1997,13 @@ Untersuchungsergebnisse
 ausfüllen
 druck
 messen
+Abendplan
+Abendspaziergang
+Mittagsruhe
+Morgenkaffee
+kaffee
+Abendspaziergang
+Mittagsruhe
+Morgenkaffee
+zumachen
+abschalten
