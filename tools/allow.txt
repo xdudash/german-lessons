@@ -1088,3 +1088,9 @@ fliege
 zwoelf
 Bordgepäck
 Sicherheitsbereich
+Gepäckraum
+Reinigungskraft
+Rezeptionistin
+Schwimmbecken
+Speisesaal
+Zimmernummer
