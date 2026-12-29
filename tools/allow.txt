@@ -2281,3 +2281,22 @@ schulden
 versprechen
 Прострочка
 прострочку
+Einzimmerwohnung, Neubauwohnung, Wohnungsbesichtigung, Wohnbereich, Mietwohnung, Monatsmiete, Mietvertrag, Nebenkosten, Kaution, Kaufvertrag, Kaufpreis, Immobilienmakler, Quadratmeter, Wohneigentum, Erreichbarkeit, Stadtrand, Dachboden, Altbau, Immobilien
+Altbau
+Einzimmerwohnung
+Immobilienmakler
+Kaufpreis
+Kaufvertrag
+Mietvertrag
+Mietwohnung
+Monatsmiete
+Nebenkosten
+Neubauwohnung
+Quadratmeter
+Stadtrand
+Wohnbereich
+Wohneigentum
+Wohnungsbesichtigung
+wissen
+Гарсоньєра
+гарсоньєра
