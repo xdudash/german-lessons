@@ -2321,3 +2321,11 @@ Weihnachtsgrüße
 Hausbewohner, Wohnung im Blick
 Hausbewohner
 sortieren
+U-Bahn, Fahrbahn, aufgerissene, Fußgängerzone, Stellplatz, kostenpflichtiger, Parkbank, Straßenbeleuchtung, leerstehendes, Ordnungsamt, Obdachloser, Stadtfest, Verkehrsanbindung, Großstadt, Mülleimer
+Fahrbahn
+Grossstadt
+Ordnungsamt
+Stadtfest
+Straßenbeleuchtung
+Verkehrsanbindung
+ziehen
