@@ -900,3 +900,15 @@ Klingelton
 Netzabdeckung
 aufladen
 telefonieren
+Brötchenröster
+Haferflocken
+Rasur
+Verspaetung
+Zahnbuerste
+abschliessen
+anziehen
+dusche
+stelle
+wache
+Zahnputzbuerste
+Zahnputzbürste
