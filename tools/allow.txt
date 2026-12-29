@@ -2211,3 +2211,18 @@ Schulfreund
 enttäuschen
 zuhoeren
 zählen
+Schulfreund, enttäuschen, zuhoeren, zählen
+Erntedank
+Geschichtsunterricht
+Hochzeitsbräuche
+Maifeuer
+Sonntagsessen
+Volksbrauch
+Volkslieder
+junge
+pflegen
+Помлазка
+помлазка
+Päckchen, Christbaum, dekorieren, entzünden, Hochzeitsbräuche, Erntedank, Volkslieder, Volksbrauch, Namenstag, Maifeuer, Ostereier
+Christbaum
+entzünden
