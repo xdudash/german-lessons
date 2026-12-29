@@ -1029,3 +1029,11 @@ kennen
 laden
 Briefmarken
 nähe
+Federball
+Kniebeugen
+Liegestütze
+Rollschuh
+Sportschuhe
+Wasserflasche
+strecke
+wärme
