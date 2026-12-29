@@ -797,3 +797,13 @@ Nachtmensch
 Schwaeche
 lache
 verlaesslich
+Festessen
+Vorschlag
+ablehnen
+erinnern
+erwähnen
+verschieben
+zustimmen
+Einladungskarte
+Einladungskarteskarte
+Fete
