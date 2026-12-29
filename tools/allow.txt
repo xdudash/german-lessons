@@ -917,3 +917,10 @@ Deckenlicht
 schlaf
 Werktag
 ruhe
+Mittagszeit
+Spaziergang
+abholen
+erledigen
+puenktlich
+spaeter
+vorhaben
