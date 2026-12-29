@@ -1186,3 +1186,16 @@ Untertiteln
 Zeichentrickfigur
 Zeichentrickfilm
 Abendgeschichte
+Kinderlied
+Konzertkarten
+Lieblingslied
+Liederliste
+Liedtext
+Musikfestival
+Musikschule
+Notenblatt
+Schlaflied
+Tanzfläche
+flaeche
+Konzertbuehne
+Konzertbühne
