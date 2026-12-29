@@ -2336,3 +2336,11 @@ Kuhherde
 Landhaus
 Wintervorräte
 freilebende, Freilebende
+Isomatte, Lagerfeuer, Wanderzeichen, Fußmarsch, Mehrbettzimmer, Heimreise, Reisetagebuch, Radtour, Trampen, Fremdsprache, Übernachten, abenteuerliche, Expedition, Gipfel, Postkarte
+Fremdsprache
+Fußmarsch
+Heimreise
+Isomatte
+Lagerfeuer
+Reisetagebuch
+Wanderzeichen
