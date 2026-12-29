@@ -383,3 +383,13 @@ Muenzen
 Rabattgutschein
 Restbetrag
 Trinkgeld
+Blumenstrauß
+Marktfrau
+Markthalle
+Marktstand
+Nuesse
+Obstkiste
+Papiertüte
+geben
+gerade
+reif
