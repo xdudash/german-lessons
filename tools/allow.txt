@@ -598,3 +598,17 @@ Wegmarkierung
 biegen
 gegenueber
 Überführung
+Autofenster
+Autoradio
+Beifahrer
+Bestaetigung
+Disponent
+Kindersitz
+Kofferraum
+Pauschalpreis
+Rückwärtsgang
+Sicherheitsgurt
+abbiegen
+bestellen
+meinen
+Warteschlange
