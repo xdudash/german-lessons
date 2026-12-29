@@ -1573,3 +1573,16 @@ Vorsagen
 abschreiben
 muendliche
 vorsagen
+Chorsingen
+Informatikunterricht
+Kurzvortrag
+Lieblingsfach
+Literaturunterricht
+Musikinstrument
+Musikunterricht
+Rechenaufgabe
+Sportunterricht
+Zeichenkurs
+Zeitstrahl
+rechnen
+zeichnen
