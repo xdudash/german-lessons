@@ -2344,3 +2344,9 @@ Isomatte
 Lagerfeuer
 Reisetagebuch
 Wanderzeichen
+Verspätung, Lautsprecher, Abfahrtstafel, Bahnsteig, Wartesaal, Tageskarte, Handy-Ticket, Ermäßigungskarte, Studentenrabatt, Fahrpreis, Sitzplatzreservierung, Fahrscheinkontrolle, Kontrolleur, Schwarzfahren, Fahrscheine, Verkehrsbetrieb, Beförderung, Entschädigung, Fundbüro, Stoßzeit, überfüllter, Flughafen, verpasster
+Abfahrtstafel
+Befoerderung
+Ermäßigungskarte
+Verkehrsbetrieb
+Bußgeld, randvoller, Fundsachen
