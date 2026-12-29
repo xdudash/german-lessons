@@ -34,3 +34,9 @@ Preisschild
 fuenf
 macht
 null
+Kaese
+Kassenbon
+Rückgeld
+Tuete
+bar
+geschehen
