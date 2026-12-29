@@ -1094,3 +1094,9 @@ Rezeptionistin
 Schwimmbecken
 Speisesaal
 Zimmernummer
+Fuehrung
+Guide
+Postkarte
+Touristengruppe
+Touristeninformation
+wunderschoen
