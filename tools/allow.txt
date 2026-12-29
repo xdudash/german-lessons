@@ -1079,3 +1079,12 @@ Fahrscheine
 Snack
 Speisewagen
 steigen
+Abflughalle
+Flughöhe
+Gate
+Gepäckkontrolle
+Mitarbeiterin
+fliege
+zwoelf
+Bordgepäck
+Sicherheitsbereich
