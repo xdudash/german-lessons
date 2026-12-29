@@ -896,3 +896,7 @@ blockieren
 klasse
 löschen
 ruf
+Klingelton
+Netzabdeckung
+aufladen
+telefonieren
