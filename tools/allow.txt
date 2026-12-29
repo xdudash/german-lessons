@@ -2099,3 +2099,14 @@ Sparkonto
 Sparschwein
 schwein
 zurückzahlen
+Ausgabentabelle
+Ausgabenübersicht
+Familienbudget
+Familienkasse
+Handyrechnung
+Handyzahlung
+Lebensmitteleinkauf
+Monatsabo
+Monatsticket
+Nebenkostenabrechnung
+Wocheneinkauf
