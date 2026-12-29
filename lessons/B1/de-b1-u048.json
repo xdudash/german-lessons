@@ -717,9 +717,9 @@
      "instruction": "Віднови порядок реплік.",
      "lines": [
       "Du: Hallo, ich will mich zum Kurs anmelden. Für den Kurs bezahlen?",
-      "Leiter des Kurses: Der Leiter des Kurses ist hier. Gruppenstunde oder Einzelunterricht?",
+      "Dozent: Der Leiter des Kurses ist hier. Gruppenstunde oder Einzelunterricht?",
       "Du: Kostenlose Probestunde.",
-      "Leiter des Kurses: Gut."
+      "Dozent: Gut."
      ],
      "why": "Спершу ти, потім викладач."
     },
