@@ -807,3 +807,7 @@ zustimmen
 Einladungskarte
 Einladungskarteskarte
 Fete
+Tageskarte
+Tischmesser
+empfehlen
+macchiato
