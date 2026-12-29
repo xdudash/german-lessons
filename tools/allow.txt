@@ -1220,3 +1220,11 @@ Wasserfarben
 falte
 Орігамі
 орігамі
+Kartenspiel
+Spieleabend
+Spielfeld
+Spielfigur
+Spielkonsole
+Spielwürfel
+wuerfel
+Legepuzzle
