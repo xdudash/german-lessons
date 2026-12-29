@@ -1132,3 +1132,14 @@ Jahreszeit
 Sommerferien
 Winterferien
 kühler
+Abfaelle
+Baeume
+Flussufer
+Laubbäume
+Nadelbäume
+Tannenzapfen
+Voegel
+Waldbank
+Waldweg
+schütze
+Stegbrücke
