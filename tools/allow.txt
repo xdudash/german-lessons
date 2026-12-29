@@ -1228,3 +1228,8 @@ Spielkonsole
 Spielwürfel
 wuerfel
 Legepuzzle
+Kletterwand
+Spielfreunde
+Spielkamerad
+halt
+huepfe
