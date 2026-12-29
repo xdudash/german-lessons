@@ -2511,3 +2511,9 @@ Kundenhotline
 Reklamationsformular
 klären
 weiterverbinden
+klären, Kundenhotline, Reklamationsformular, weiterverbinden
+Garantiezeit, Kundendienststelle, mangelhafte, beschädigter, kaputtgegangen, Aktionspreis, Bonusprogramm, Versandkosten, Kartenzahlung, fehlgeschlagen, erstatten
+Aktionspreis
+Bonusprogramm
+Garantiezeit
+Kundendienststelle
