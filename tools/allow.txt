@@ -223,3 +223,14 @@ Taschenrechner
 Zeichenpapier
 Папка
 папка
+Brotscheibe
+Haferbrei
+Konfituere
+Käsescheibe
+Loeffel
+Plinsen
+Röstbrot
+Rührei
+Schlagsahne
+fruehstuecken
+болтанка
