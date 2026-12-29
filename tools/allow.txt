@@ -2160,3 +2160,8 @@ Kindheitserinnerung
 ausflug
 erleben
 erzählen
+Autopanne
+Hauptursache
+Planänderung
+dank
+panne
