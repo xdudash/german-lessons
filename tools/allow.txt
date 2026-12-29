@@ -2196,3 +2196,9 @@ Vogelgesang
 Waldspaziergang
 herumirren
 Huette, Vogelgesang, Waldspaziergang, herumirren
+Unterstützung
+entschuldigen
+hingekriegt
+verständigen
+Unterstützung, entschuldigen, hingekriegt, verständigen, Stichpunkte, aufschreiben
+Stichpunkte
