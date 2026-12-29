@@ -83,3 +83,11 @@ schicken
 strasse
 straße
 wohnen
+Kueche
+Kuehlschrank
+Kühlschrank
+Schlafzimmer
+Waschmaschine
+hoch
+mal
+vermieten
