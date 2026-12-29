@@ -1509,3 +1509,11 @@ jünger
 kuerzer
 laenger
 schwaecher
+Deutschstunde
+Hilfestellung
+Uebersetzung
+Uebung
+erklären
+verbessern
+Übersetzung
+üben
