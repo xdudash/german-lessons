@@ -189,3 +189,7 @@ Familienwörter
 Geschwisterkind
 Großeltern
 Пльзені
+Date
+Mitbewohner
+einladen
+pass
