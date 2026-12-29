@@ -642,3 +642,13 @@ Radweg
 Tretroller
 treten
 прайсі
+Bahnsteig
+Fahrtrichtung
+Fernzug
+Schließfach
+Schnellzug
+Sitzplatzreservierung
+Wartesaal
+Zugbegleiter
+Zugverbindung
+erreichen
