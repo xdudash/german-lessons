@@ -193,3 +193,17 @@ Date
 Mitbewohner
 einladen
 pass
+Erdkunde
+Hausaufgaben
+Klassenarbeit
+Klassenzimmer
+Naturkunde
+Schulbank
+Schulfach
+Schulfächer
+Stundenplan
+Turnhalle
+Umkleideraum
+Unterrichtsstunde
+Deutschunterricht
+Englischunterricht
