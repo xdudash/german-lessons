@@ -71,3 +71,15 @@ Ladekabel
 Neumann
 Passwort
 schreiben
+Blumenstraße
+Briefkasten
+Briefmarke
+Hausnummer
+Paketbote
+Postangestellte
+Tuer
+Unterschrift
+schicken
+strasse
+straße
+wohnen
