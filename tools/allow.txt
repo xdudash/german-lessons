@@ -1000,3 +1000,9 @@ Versichertenkarte
 Wartezimmer
 Zahnarzt
 messe
+Einzelkind
+Familienfeier
+Großmutter
+Großvater
+Patenonkel
+Patentante
