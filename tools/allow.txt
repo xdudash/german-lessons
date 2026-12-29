@@ -2530,3 +2530,6 @@ Anmerkung, Überarbeitung, korrigieren, Einwände, umschreiben, aufmuntern, sach
 aufmuntern
 umschreiben
 Lampenfieber, aufgewühlt, ausgelaugt, enttäuscht, Erleichterung, Traurigkeit, gelassen, neugierig, peinlich, Bedenken
+Priorität, ausprobieren, abschließen, kennenlernen, großziehen, Fremdsprache
+glauben
+Schulabschluss
