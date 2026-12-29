@@ -2141,3 +2141,8 @@ tanken
 Stromausfall
 retten
 Überschrift
+Loesung
+anhören
+bewahren
+stimme
+verteidigen
