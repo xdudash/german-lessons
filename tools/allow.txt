@@ -945,3 +945,4 @@ Gemuese
 tiefgefroren
 Speiseplan
 deck
+Knabberzeug
