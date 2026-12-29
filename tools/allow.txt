@@ -1344,3 +1344,8 @@ Zahnspange
 Zahnstein
 roentgen
 Zähneputzen
+Hausordnung
+Morgenroutine
+Nachtruhe
+Ruhezeit
+rede
