@@ -2110,3 +2110,9 @@ Monatsabo
 Monatsticket
 Nebenkostenabrechnung
 Wocheneinkauf
+Dachrinne
+abdichten
+anbringen
+festdrehen
+säubern
+umstellen
