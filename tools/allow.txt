@@ -356,3 +356,17 @@ minzig
 Цільнозерновий
 цільнозерновий
 Schokoladentafel
+Einkaufskorb
+Einkaufswagen
+Einkaufszettel
+Preisliste
+Schaufenster
+Strichcode
+Vorrat
+suchen
+Прайс
+прайс
+Ladenausgang
+Ladeneingang
+Verbrauchermarkt
+Warenregal
