@@ -1421,3 +1421,13 @@ sage
 streichen
 поломки
 Wandfliesen
+Großputz
+Hausputz
+Müllcontainer
+Rausbringen
+Wäscheständer
+aufgeraeumt
+entfernen
+rausbringen
+spuelen
+trennen
