@@ -234,3 +234,10 @@ Rührei
 Schlagsahne
 fruehstuecken
 болтанка
+Hauptgericht
+Knoedel
+Rindfleischsuppe
+Schweinefleisch
+Tischdecke
+Törtchen
+прибори
