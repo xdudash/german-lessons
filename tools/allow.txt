@@ -2466,3 +2466,12 @@ Schlagzeile
 Sportergebnisse
 Wochenblatt
 portal
+portal, Sportergebnisse, Schlagzeile, Wochenblatt
+Profilbild, Follower, Nachrichtenkette, Virenschutz, Freundschaftsanfrage, Datenschutzeinstellungen, Mobbing, Passwort, Betrug, Update
+Datenschutz
+Datenschutzeinstellungen
+Follower
+Nachrichtenkette
+Profilbild
+Virenschutz
+veröffentlichen
