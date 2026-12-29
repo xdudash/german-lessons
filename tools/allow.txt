@@ -91,3 +91,5 @@ Waschmaschine
 hoch
 mal
 vermieten
+Abendessen
+nehmen
