@@ -52,3 +52,6 @@ Wachmann
 drücken
 Bahnhof
 Stadtplan
+spaet
+Öffnungszeiten
+Vormittag
