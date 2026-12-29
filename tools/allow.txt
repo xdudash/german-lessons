@@ -1199,3 +1199,15 @@ Tanzfläche
 flaeche
 Konzertbuehne
 Konzertbühne
+Bilderbuch
+Buchhandlung
+Buchseite
+Buecher
+Comicheft
+Leseausweis
+Leselampe
+Lesezeichen
+Märchenbuch
+Tierbuch
+Zeitschrift
+ausweis
