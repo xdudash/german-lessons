@@ -941,3 +941,5 @@ Wasserkessel
 Пропилососю
 випрю
 пропилососю
+Gemuese
+tiefgefroren
