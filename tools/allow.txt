@@ -2350,3 +2350,8 @@ Befoerderung
 Ermäßigungskarte
 Verkehrsbetrieb
 Bußgeld, randvoller, Fundsachen
+Urlaubspläne, Skiausflug, Zimmerreservierung, Vollpension, Liegestuhl, Sonnenschirm, Faulenzen, Altstadt-Rundgang, Abendspaziergang, Promenade, verpatzter, Souvenirs, Sonnenbrand
+Rundgang
+Skiausflug
+Urlaubspläne
+Vollpension
