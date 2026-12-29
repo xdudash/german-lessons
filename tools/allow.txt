@@ -1739,3 +1739,16 @@ Verkehrsbetriebs
 Verkehrsstau
 schaffen
 überqueren
+Verkehrsbetriebs
+Verkehrsstau
+schaffen
+überqueren
+Ferienwohnung
+Hüttenmiete
+Reisebüro
+Reiseplan
+Reiseziel
+Städtetrip
+Urlaubsangebot
+Urlaubsbudget
+buchen
