@@ -1412,3 +1412,6 @@ service
 нагетси
 хот
 чізбургер
+aufmachen
+decken
+Familienbrettspiel
