@@ -439,3 +439,16 @@ Waschbecken
 Waschlappen
 Zahnbürste
 Zahnpasta
+Abstellkammer
+Blitzsauber
+Kehrschaufel
+Muelleimer
+Mülleimer
+Putzeimer
+Putzlappen
+Spülmittel
+Staubtuch
+Wischmopp
+Wischtuch
+blitzsauber
+polieren
