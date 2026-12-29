@@ -159,3 +159,11 @@ Schauspieler
 Schueler
 Поліцейський
 поліцейський
+Bruecke
+Landstraße
+Marktplatz
+Schwimmbad
+Spielplatz
+Supermarkt
+Tierpark
+treffen
