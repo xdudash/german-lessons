@@ -1788,3 +1788,14 @@ Passkontrolle
 Reiseunterlagen
 Zentralbahnhof
 Zugticket
+Passkontrolle
+Reiseunterlagen
+Zentralbahnhof
+Zugticket
+Ersatzschlüssel
+Gegenstand
+Geldbörse
+Lederportemonnaie
+Verlustmeldung
+beschreiben
+sperren
