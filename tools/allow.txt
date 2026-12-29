@@ -2395,3 +2395,20 @@ erschöpft, Burnout, urteilen, nahestehenden, Fachleuten, Selbsthilfegruppe, Aus
 Burnout
 Fachleuten
 Selbsthilfegruppe
+Eishockeyturnier, Tennissatz, Laufwettbewerb, Schwimmstaffel, Schlusspfiff, Heimmannschaft, Siegerpodest, Stollenschuhe, Sportausrüstung, Trainingsplan, Mannschaftskapitän, Weltmeisterschaft
+Eishockeyturnier
+Goldmedaille
+Heimmannschaft
+Laufwettbewerb
+Mannschaftskapitän
+Schachturnier
+Schlusspfiff
+Schwimmstaffel
+Siegerpodest
+Sportausrüstung
+Stollenschuhe
+Strassen
+Tennissatz
+Tischtennis
+Trainingsplan
+satz
