@@ -1564,3 +1564,12 @@ draussen
 runterfallen
 zurueck
 Vorschule
+Klassenausflug
+Klassenlehrer
+Pruefung
+Schuldirektor
+Schulnachricht
+Vorsagen
+abschreiben
+muendliche
+vorsagen
