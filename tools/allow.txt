@@ -972,3 +972,8 @@ Baumwolle
 Bekleidungsgeschäft
 Oberhemd
 Winterjacke
+Armbanduhren
+Guertel
+Huete
+Schuhgröße
+enge
