@@ -678,3 +678,12 @@ Zimmermädchen
 Zimmerschluessel
 Zimmerschlüssel
 out
+Liegestuhl
+Rettungsschwimmer
+Ruderboot
+Sonnencreme
+Sonnenschirm
+Wasserball
+schwimmen
+tief
+Sommerhitze
