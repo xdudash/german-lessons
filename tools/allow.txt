@@ -2093,3 +2093,9 @@ leiter
 programmieren
 schatz
 Leiter
+Kontostand
+Rabattaktion
+Sparkonto
+Sparschwein
+schwein
+zurückzahlen
