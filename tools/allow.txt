@@ -924,3 +924,5 @@ erledigen
 puenktlich
 spaeter
 vorhaben
+Hausarzt
+erhoehte
