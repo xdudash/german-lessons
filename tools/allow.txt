@@ -912,3 +912,6 @@ stelle
 wache
 Zahnputzbuerste
 Zahnputzbürste
+Bettdecke
+Deckenlicht
+schlaf
