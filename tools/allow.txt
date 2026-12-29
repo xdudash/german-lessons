@@ -93,3 +93,11 @@ mal
 vermieten
 Abendessen
 nehmen
+Ausweisnummer
+Geburtsdatum
+Meldeadresse
+Reisepass
+Staatsangehörigkeit
+fülle
+füllen
+прийомі
