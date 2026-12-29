@@ -241,3 +241,9 @@ Schweinefleisch
 Tischdecke
 Törtchen
 прибори
+Blumenkohl
+Gemüsesalat
+Kuerbis
+Rucola
+Weisskohl
+Weißkohl
