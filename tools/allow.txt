@@ -2517,3 +2517,10 @@ Aktionspreis
 Bonusprogramm
 Garantiezeit
 Kundendienststelle
+Wasserhahn, Kurzschluss, Steckdose, Glühbirne, Waschmaschine, Spülmaschine, Kostenvoranschlag, Reparaturtermin, Heizungsausfall, Schraubenzieher, Bohrmaschine, Rohrbruch, Preisschätzung
+Heizungsausfall
+Kostenvoranschlag
+Kurzschluss
+Reparaturtermin
+Rohrbruch
+vereinbaren
