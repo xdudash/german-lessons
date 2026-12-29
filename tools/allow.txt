@@ -2431,3 +2431,13 @@ Drehbuch
 Familienserie
 Nebenfigur
 schauspielerische
+Nachttisch, Geschichtsbuch, Leihbücherei, Rabattaktion, Bestsellerautor, Buchmesse, Lesekreis, Lesezeichen, Buchbesprechung, Schriftsteller, Erzählungen
+Bestsellerautor
+Buchbesprechung
+Buchmesse
+Erzaehlungen
+Geschichtsbuch
+Leihbücherei
+Lesekreis
+Liebesroman
+Reader
