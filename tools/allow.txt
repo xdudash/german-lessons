@@ -2032,3 +2032,12 @@ baer
 kamerad
 Rucksack
 Einschlafen
+Gruppenarbeit
+Halbjahreszeugnis
+Klassenbuch
+Lernplan
+Mitschülern
+Schulpsychologe
+Klassenbuch
+Lernplan
+Mitschülern
