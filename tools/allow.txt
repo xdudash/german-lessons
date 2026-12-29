@@ -370,3 +370,16 @@ Ladenausgang
 Ladeneingang
 Verbrauchermarkt
 Warenregal
+Bargeld
+Geheimzahl
+Geldschein
+Geschenkgutschein
+Kartenterminal
+Kassenbereich
+Kassenzettel
+Kreditkarte
+Kundenkarte
+Muenzen
+Rabattgutschein
+Restbetrag
+Trinkgeld
