@@ -1916,3 +1916,15 @@ Ohrhörer
 verein
 stimmen
 karte
+Audioguide
+Bleistiftzeichnung
+Familienkarte
+Gemäldeausstellung
+Hauptdarsteller
+Kindervorstellung
+Puppentheater
+Sonderausstellung
+Theateraufführung
+Theaterkarte
+Wandmalerei
+акварелью
