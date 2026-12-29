@@ -882,7 +882,7 @@
      "type": "sentence_builder",
      "instruction": "Склади речення.",
      "context": "Скажи: «Вибачте, семінар». Почни зі слова «Entschuldigung».",
-     "sentence": "Entschuldigung, mein mein Seminar beginnt schon.",
+     "sentence": "Entschuldigung, mein Seminar beginnt schon.",
      "why": "Mein Seminar — семінар."
     },
     {
