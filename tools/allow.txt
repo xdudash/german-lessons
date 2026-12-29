@@ -785,3 +785,9 @@ Songtext
 tanz
 Плейлист
 плейлист
+Auslaender
+Heimatstadt
+Spitzname
+Zuerich
+kennenlernen
+verabreden
