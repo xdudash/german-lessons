@@ -1635,3 +1635,10 @@ bringen
 glutenfreies
 leid
 Glutenallergiker
+Glutenallergiker
+Rabattcode
+Spontankauf
+Warenkorb
+verfolgen
+vergleichen
+überlegen
