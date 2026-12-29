@@ -2533,3 +2533,16 @@ Lampenfieber, aufgewühlt, ausgelaugt, enttäuscht, Erleichterung, Traurigkeit, 
 Priorität, ausprobieren, abschließen, kennenlernen, großziehen, Fremdsprache
 glauben
 Schulabschluss
+Schulabschluss
+Ehrenamtlicher, Lebensmittelausgabe, Tierheim, Mitgliederversammlung, Gemeinschaftsgarten, Nachbarschaftstreff, Unterschriftenliste, Gemeinderat, unentgeltlich
+Bürgermeister
+Diskussionsrunde
+Gemeinderat
+Gemeinschaftsgarten
+Hilfswerk
+Lebensmittelausgabe
+Mitgliederversammlung
+Nachbarschaftstreff
+Spendenaktion
+Unterschriftenliste
+spenden
