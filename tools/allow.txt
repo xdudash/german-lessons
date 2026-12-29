@@ -1499,3 +1499,6 @@ Zeitungsartikel
 glaube
 umschalten
 Sportnachrichten
+Wochenendplan
+Apfelkuchen
+heim
