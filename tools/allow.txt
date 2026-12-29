@@ -2268,3 +2268,16 @@ Monatseinkommen
 notieren
 Spardose, Gutscheinheft
 Spardose
+Hypothek, Darlehen, Monatsrate, Ratenplan, Rückzahlungsplan, Schuldenfalle, Kleingedrucktes, Kreditversicherung, Bürge, Gläubiger, Schuldner, Mahnung, Rückzahlung, Zinsen, Laufzeit, zurückzahlen, unzuverlässiger, Hypothek
+Kreditversicherung
+Laufzeit
+Monatsrate
+Ratenplan
+Rueckzahlung
+Rückzahlung
+Rückzahlungsplan
+Schuldenfalle
+schulden
+versprechen
+Прострочка
+прострочку
