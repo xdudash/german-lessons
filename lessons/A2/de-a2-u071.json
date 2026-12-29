@@ -840,7 +840,7 @@
      "cs": "Das Hemd bügeln",
      "uk": "випрасувати сорочку",
      "say": "дас гемд бюґельн",
-     "exCs": "Danke, das Hemd Wäsche bügeln.",
+     "exCs": "Danke, das Hemd bügeln.",
      "exUk": "Дякую, випрасувати сорочку."
     },
     {
@@ -931,7 +931,7 @@
       ],
       [
        "Ти",
-       "Wäsche zusammenlegen und das Hemd Wäsche bügeln."
+       "Wäsche zusammenlegen und das Hemd bügeln."
       ]
      ],
      "right": "Ти складаєш білизну й прасуєш сорочку.",
