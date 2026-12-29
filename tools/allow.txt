@@ -124,3 +124,6 @@ warten
 schließen
 gross
 muede
+Natuerlich
+gefaellt
+Ciao
