@@ -664,3 +664,17 @@ Sicherheitskontrolle
 abheben
 політом
 Ankunftshalle
+Campingplatz
+Doppelzimmer
+Einzelzimmer
+Fotoapparat
+Hostel
+Laerm
+Pauschalreise
+Reiseleiter
+Urlaubsfoto
+Zimmermaedchen
+Zimmermädchen
+Zimmerschluessel
+Zimmerschlüssel
+out
