@@ -1247,3 +1247,17 @@ Matheaufgabe
 Schlafengehen
 erklaer
 lernen
+Abendkurs
+Anfaenger
+Anmeldeformular
+Arbeitsheft
+Deutschkurs
+Kursbuch
+Kursleiter
+Kursleiterin
+Montagabend
+Sprachschule
+Studierendensekretariat
+Vorlesung
+Woerterbuch
+Wörterbuch
