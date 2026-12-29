@@ -1270,7 +1270,7 @@
      "instruction": "Віднови порядок реплік.",
      "lines": [
       "Katze: Miau. Achtung!",
-      "Du: Den Fernseher einschalten. Sport.",
+      "Du: Den Fernseher einschalten. Sportnachrichten.",
       "Freund: Live-Übertragung. Stimmt das?",
       "Du: Überprüfen. Nachrichten."
      ],
@@ -1281,7 +1281,7 @@
      "instruction": "Яка фраза означає «перевірити»?",
      "right": "Überprüfen",
      "wrong": [
-      "Sport heute",
+      "Sportnachrichten heute",
       "Zeitung sofort"
      ],
      "why": "Überprüfen — перевірити."
