@@ -101,3 +101,9 @@ Staatsangehörigkeit
 fülle
 füllen
 прийомі
+Krankenhaus
+Krankenwagen
+Ruecken
+weh
+übel
+прийом
