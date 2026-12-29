@@ -995,3 +995,8 @@ Hustensaft
 Lutschtabletten
 Nasentropfen
 Schnittwunde
+Blutdruck
+Versichertenkarte
+Wartezimmer
+Zahnarzt
+messe
