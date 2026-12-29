@@ -15,14 +15,14 @@
      "cs": "Großer Esstisch",
      "uk": "обідній стіл",
      "say": "ґросер естіш",
-     "exCs": "Guten Tag, Großer Esstisch.",
+     "exCs": "Guten Tag, großer Esstisch.",
      "exUk": "Добрий день, обідній стіл."
     },
     {
      "cs": "Niedriger Couchtisch",
      "uk": "журнальний столик",
      "say": "нідріґер каучтіш",
-     "exCs": "Hallo, Niedriger Couchtisch.",
+     "exCs": "Hallo, niedriger Couchtisch.",
      "exUk": "Привіт, журнальний столик."
     },
     {
@@ -126,7 +126,7 @@
     {
      "type": "dropdown_blank",
      "instruction": "Журнальний столик.",
-     "sentence": "Hallo, [Niedriger Couchtisch|Fernsehschrank].",
+     "sentence": "Hallo, [niedriger Couchtisch|Fernsehschrank].",
      "why": "Niedriger Couchtisch — журнальний столик."
     },
     {
@@ -363,7 +363,7 @@
     {
      "type": "true_false",
      "instruction": "Прочитай і виріши: правда чи неправда.",
-     "text": "Hallo, Großer Esstisch. Schreibtischstuhl.",
+     "text": "Hallo, großer Esstisch. Schreibtischstuhl.",
      "statement": "Це про меблі.",
      "answer": true,
      "why": "Großer Esstisch — обідній стіл."
@@ -371,7 +371,7 @@
     {
      "type": "dropdown_blank",
      "instruction": "Обери фразу.",
-     "sentence": "Entschuldigung, [Niedriger Couchtisch|weicher Teppich].",
+     "sentence": "Entschuldigung, [niedriger Couchtisch|weicher Teppich].",
      "why": "Niedriger Couchtisch — журнальний столик."
     },
     {
@@ -966,7 +966,7 @@
    ],
    "words": [
     {
-     "cs": "Das Sofa das Sofa verschieben",
+     "cs": "Das Sofa verschieben",
      "uk": "пересунути",
      "say": "дас зофа фершібен",
      "exCs": "Guten Tag, das Sofa verschieben.",
@@ -1007,7 +1007,7 @@
      "instruction": "Ти питаєш, куди поставити шафу. Що кажеш?",
      "right": "Wo stellen wir es hin?",
      "wrong": [
-      "Das Sofa das Sofa verschieben.",
+      "Das Sofa verschieben.",
       "Es ist schief."
      ],
      "why": "Wo stellen wir es hin — де це поставимо."
@@ -1036,7 +1036,7 @@
      "pairs": [
       [
        "пересунути",
-       "Das Sofa das Sofa verschieben"
+       "Das Sofa verschieben"
       ],
       [
        "переставляти меблі",
@@ -1060,7 +1060,7 @@
     {
      "type": "true_false",
      "instruction": "Прочитай і виріши: правда чи неправда.",
-     "text": "Das Sofa das Sofa verschieben. Es ist schief. Der Kaffee ist hier.",
+     "text": "Das Sofa verschieben. Es ist schief. Der Kaffee ist hier.",
      "statement": "Це про меблі.",
      "answer": true,
      "why": "Es ist schief — воно криве."
@@ -1075,7 +1075,7 @@
       ],
       [
        "Ти",
-       "Das passt nicht. Das Sofa das Sofa verschieben."
+       "Das passt nicht. Das Sofa verschieben."
       ]
      ],
      "right": "Ти кажеш, що не підходить, і хочеш пересунути.",
@@ -1099,7 +1099,7 @@
      "type": "dropdown_blank",
      "instruction": "Пересунути.",
      "sentence": "Guten Tag, [das Sofa verschieben|das passt nicht].",
-     "why": "Das Sofa das Sofa verschieben — пересунути."
+     "why": "Das Sofa verschieben — пересунути."
     }
    ]
   },
