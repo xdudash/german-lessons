@@ -2441,3 +2441,17 @@ Leihbücherei
 Lesekreis
 Liebesroman
 Reader
+Liebesroman, Reader
+Rockkonzert, Jazzabend, Volkslied, Streichquartett, Opernvorstellung, Lieblingsband, Songtext, Gitarrensolo, Schlagzeuger, Bassist, Musikgeschmack, Sommerfestival, Kopfhörer, Lautsprecher, Playlist
+Gitarrensolo
+Jazzabend
+Lieblingsband
+Musikgeschmack
+Opernvorstellung
+Rockkonzert
+Sommerfestival
+Streichquartett
+Volkslied
+konzert
+quartett
+solo
