@@ -308,3 +308,8 @@ mittel
 passen
 Заколка
 заколка
+Eiszapfen
+Regenschauer
+Schneemann
+Thermometer
+Wettervorhersage
