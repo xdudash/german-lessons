@@ -121,3 +121,4 @@ moechte
 setzen
 warten
 öffnen
+schließen
