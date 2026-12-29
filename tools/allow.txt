@@ -2242,3 +2242,19 @@ Suessigkeiten
 Woerter
 пустушка
 großziehen, Nachwuchs
+Lieblingslehrerin, Schulklingel, Banknachbar, Klassenfoto, Klassentreffen, Chemiestunde, Sportstunde, Lesestunde, Nachmittagsbetreuung, Geschichtslehrer, Schulbank, Schultafel, Schulheft, Schulnoten, Ranzen, Schulzeit
+Banknachbar
+Chemiestunde
+Geschichtslehrer
+Klassenfoto
+Klassentreffen
+Lesestunde
+Lieblingslehrerin
+Nachmittagsbetreuung
+Schulheft
+Schulklingel
+Schulnoten
+Schultafel
+Sportstunde
+Klassenkameraden, Klassenzimmer
+Klassenkameraden
