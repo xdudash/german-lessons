@@ -2475,3 +2475,13 @@ Nachrichtenkette
 Profilbild
 Virenschutz
 veröffentlichen
+Smartwatch, Laptop, Kabellose, Ladegerät, Spracherkennung, Sprachassistent, Saugroboter, Chatbot, Fingerabdruckleser, Drohne, WLAN, Online-Treffen
+Chatbot
+Cloud
+Fingerabdruckleser
+Haushalt
+Saugroboter
+Smartwatch
+Sprachassistent
+Spracherkennung
+sichern
