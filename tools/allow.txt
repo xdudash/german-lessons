@@ -2182,3 +2182,7 @@ paar
 paar
 Augenblick
 beschweren
+Augenblick, beschweren
+Nachnehmen
+nachnehmen
+Nachnehmen, nachnehmen
