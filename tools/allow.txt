@@ -933,3 +933,8 @@ häng
 schoensten
 Wohnkueche
 Wohnküche
+Muell
+Spülmaschine
+Steckdose
+Fernsehfernbedienung
+Wasserkessel
