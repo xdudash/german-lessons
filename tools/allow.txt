@@ -1415,3 +1415,9 @@ service
 aufmachen
 decken
 Familienbrettspiel
+Spülbecken
+Wohnungsreparatur
+sage
+streichen
+поломки
+Wandfliesen
