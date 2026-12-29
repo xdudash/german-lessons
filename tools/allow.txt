@@ -1037,3 +1037,11 @@ Sportschuhe
 Wasserflasche
 strecke
 wärme
+Badehose
+Badekappe
+Bademeister
+Badetuch
+Sandburg
+Schwimmbrille
+Schwimmreifen
+springen
