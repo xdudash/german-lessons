@@ -1075,3 +1075,7 @@ Plaetze
 Rückfahrt
 Studentenrabatt
 guenstig
+Fahrscheine
+Snack
+Speisewagen
+steigen
