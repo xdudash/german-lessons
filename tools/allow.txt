@@ -247,3 +247,14 @@ Kuerbis
 Rucola
 Weisskohl
 Weißkohl
+Erdbeere
+Erdbeeren
+Granatapfel
+Grapefruit
+Kiwi
+Limette
+Sauerkirsche
+Stachelbeere
+Süßkirsche
+Trockenfrüchte
+Weintrauben
