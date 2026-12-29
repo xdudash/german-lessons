@@ -50,3 +50,5 @@ Schlussverkauf
 Vorsicht
 Wachmann
 drücken
+Bahnhof
+Stadtplan
