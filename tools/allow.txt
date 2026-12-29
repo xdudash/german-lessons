@@ -533,3 +533,16 @@ Zollstock
 fest
 halten
 Schraubenmutter
+Bildschirm
+Entsafter
+Fernbedienung
+Geraet
+Kaffeemaschine
+Klimaanlage
+Kochplatte
+Kopfhörer
+Ladegerät
+Lichtschalter
+Mikrowelle
+schalten
+Elektrokocher
