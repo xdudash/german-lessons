@@ -1233,3 +1233,12 @@ Spielfreunde
 Spielkamerad
 halt
 huepfe
+Deutschtest
+Elternabend
+Klassenlehrerin
+Kunstunterricht
+Mitschüler
+Mitschülerin
+Schulbus
+weiss
+Wochenstundenplan
