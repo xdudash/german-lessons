@@ -915,3 +915,5 @@ Zahnputzbürste
 Bettdecke
 Deckenlicht
 schlaf
+Werktag
+ruhe
