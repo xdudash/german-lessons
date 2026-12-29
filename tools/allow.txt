@@ -1123,3 +1123,7 @@ baum
 bemalen
 verpacken
 Ostereier
+Sonnenbrille
+Sonnenmilch
+Regenstiefel
+Wetterbericht
