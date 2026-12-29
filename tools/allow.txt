@@ -2138,3 +2138,6 @@ gewähren
 kontrolle
 tanken
 Ölkontrolle
+Stromausfall
+retten
+Überschrift
