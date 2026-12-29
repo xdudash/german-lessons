@@ -65,3 +65,9 @@ Straßenbahn
 Taxifahrer
 kosten
 plan
+App
+Handynummer
+Ladekabel
+Neumann
+Passwort
+schreiben
