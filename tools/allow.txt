@@ -953,3 +953,6 @@ Windbeutel
 grosser
 вітрник
 Wechselgeld
+Broetchen
+Hefeklöße
+Mohnkuchen
