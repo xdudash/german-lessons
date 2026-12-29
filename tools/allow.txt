@@ -144,3 +144,11 @@ Mineralwasser
 essen
 heiss
 suess
+Couchtisch
+Gastgeberin
+Kochtopf
+Vorhang
+Wohnzimmer
+Zimmerdecke
+stehen
+Wanduhr
