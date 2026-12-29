@@ -879,3 +879,12 @@ Nähgarn
 Nähnadel
 lesen
 sammeln
+Eishockey
+Fitnessstudio
+Fussball
+Fußballspiel
+Spielplan
+Spielstand
+Sportplatz
+drücke
+Schwimmsport
